@@ -1,6 +1,6 @@
 # Lodestar Academy
 
-[Lodestar Academy](https://chainsafe.github.io/lodestar-academy/) is a collection of interactive lessons for engineers who want to understand how Ethereum clients work. Follow a diagram step by step, change the inputs to a worked example, and test your understanding with a quiz.
+[Lodestar Academy](https://academy.lodestar.casa/) is a collection of interactive lessons for engineers who want to understand how Ethereum clients work. Follow a diagram step by step, change the inputs to a worked example, and test your understanding with a quiz.
 
 ## Lessons
 
@@ -8,7 +8,7 @@
 
 How can a validator sign many messages under one public key when each signing key is safe to use only once? Start with a four-bit toy model, explore a tree of one-time keys, then follow a signature through key generation, signing and verification.
 
-[Start the lesson](https://chainsafe.github.io/lodestar-academy/leanxmss/) · [Take the quiz](https://chainsafe.github.io/lodestar-academy/leanxmss/#quiz) · [Inspect the worked example](tools/leanxmss-trace/)
+[Start the lesson](https://academy.lodestar.casa/leanxmss/) · [Take the quiz](https://academy.lodestar.casa/leanxmss/#quiz) · [Inspect the worked example](tools/leanxmss-trace/)
 
 ## Adding a lesson
 
